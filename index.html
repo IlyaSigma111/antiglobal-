@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Антиглобалисты | Обществознание | 9–11 класс</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: radial-gradient(circle at 20% 30%, #1a1a2e, #0a0a1a);
+            color: #eef4ff;
+            min-height: 100vh;
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        /* глоу-сферы */
+        .glow-sphere {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(90px);
+            opacity: 0.15;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .sphere-1 { width: 60vw; height: 60vw; top: -30vh; left: -20vw; background: #2b4a7a; }
+        .sphere-2 { width: 50vw; height: 50vw; bottom: -30vh; right: -10vw; background: #4a2a5a; }
+        .sphere-3 { width: 45vw; height: 45vw; top: 50%; left: 50%; background: #7a4e2b; }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* стеклянные карточки */
+        .glass-card {
+            background: rgba(20, 25, 45, 0.55);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 2rem;
+            padding: 2rem;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.5);
+            transition: transform 0.2s;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff, #b0c4ff, #7a9eff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            opacity: 0.75;
+            border-left: 3px solid #ffaa44;
+            padding-left: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin: 1.2rem 0 1rem 0;
+            border-left: 4px solid #ffaa44;
+            padding-left: 1rem;
+            color: #ffe0b3;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 1rem 0 0.5rem 0;
+            color: #ffdd99;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .info-card {
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 1.5rem;
+            padding: 1.2rem;
+            transition: all 0.2s;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .info-card:hover {
+            background: rgba(0, 0, 0, 0.5);
+            transform: translateY(-4px);
+            border-color: rgba(255, 170, 68, 0.3);
+        }
+
+        .badge {
+            display: inline-block;
+            background: #ffaa44;
+            color: #1a1a2e;
+            font-weight: bold;
+            padding: 0.2rem 0.8rem;
+            border-radius: 2rem;
+            font-size: 0.7rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .quote {
+            font-style: italic;
+            background: rgba(255, 170, 68, 0.1);
+            border-left: 4px solid #ffaa44;
+            padding: 1rem;
+            border-radius: 1rem;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 1.2rem;
+            font-size: 0.85rem;
+            opacity: 0.6;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 700px) {
+            body { padding: 1rem; }
+            h1 { font-size: 1.6rem; }
+            h2 { font-size: 1.3rem; }
+            .glass-card { padding: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="glow-sphere sphere-1"></div>
+<div class="glow-sphere sphere-2"></div>
+<div class="glow-sphere sphere-3"></div>
+
+<div class="container">
+    <!-- ГЛАВНЫЙ ЗАГОЛОВОК -->
+    <div class="glass-card">
+        <h1>✊ Кто такие антиглобалисты?</h1>
+        <div class="subhead">Движение против неолиберальной глобализации · Социальные протесты · Идеи и критика</div>
+    </div>
+
+    <!-- ВВЕДЕНИЕ: определение -->
+    <div class="glass-card">
+        <h2>📌 Определение</h2>
+        <p><strong>Антиглобалисты</strong> — это представители общественного движения, выступающие против модели глобализации, которая, по их мнению, усиливает разрыв между богатыми и бедными, уничтожает национальные экономики, ущемляет права рабочих и наносит ущерб окружающей среде. Антиглобализм не отрицает взаимосвязи мира, но критикует <strong>неолиберальную глобализацию</strong>, управляемую транснациональными корпорациями и международными финансовыми институтами (МВФ, Всемирный банк, ВТО).</p>
+        <div class="quote">«Мир — не товар» — один из известных лозунгов антиглобалистов.</div>
+    </div>
+
+    <!-- ИСТОРИЯ И ЗНАКОВЫЕ СОБЫТИЯ -->
+    <div class="glass-card">
+        <h2>📅 Как появилось движение?</h2>
+        <div class="grid-2">
+            <div class="info-card">
+                <span class="badge">1999</span>
+                <h3>Сиэтлская битва</h3>
+                <p>В ноябре 1999 года более 50 000 активистов заблокировали заседание ВТО в Сиэтле. Это событие считается <strong>рождением массового антиглобалистского движения</strong>. Протесты были направлены против несправедливых правил международной торговли.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">2001</span>
+                <h3>Саммит в Генуе</h3>
+                <p>Один из самых кровавых протестов — 250 000 демонстрантов против «Большой восьмёрки». Погиб протестующий Карло Джулиани. Событие показало жёсткость полицейских мер и сплотило антиглобалистов по всему миру.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">1995–2010</span>
+                <h3>Альтернативные саммиты</h3>
+                <p>Всемирный социальный форум в Порту-Алегри (Бразилия) стал ежегодным противовесом Давосу. Тысячи активистов обсуждают проекты справедливого мира без диктата корпораций.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ОСНОВНЫЕ ИДЕИ И ТРЕБОВАНИЯ -->
+    <div class="glass-card">
+        <h2>💡 Идеи и требования антиглобалистов</h2>
+        <div class="grid-2">
+            <div class="info-card">
+                <span class="badge">🔻</span>
+                <h3>Справедливая торговля</h3>
+                <p>Отказ от неравноправных соглашений, защита местных производителей, отмена долгов развивающихся стран.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">🌍</span>
+                <h3>Экологическая справедливость</h3>
+                <p>Противодействие климатическому кризису, загрязнению от транснациональных корпораций, защита лесов и воды.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">👥</span>
+                <h3>Права человека и труд</h3>
+                <p>Достойная зарплата, свобода профсоюзов, запрет детского труда, социальные гарантии для всех.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">🏛️</span>
+                <h3>Демократия без корпоративного диктата</h3>
+                <p>Критика ВТО, МВФ и «Большой семёрки» как инструментов влияния богатых стран на бедные.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЧТО КРИТИКУЮТ? -->
+    <div class="glass-card">
+        <h2>⚠️ Против чего выступают антиглобалисты?</h2>
+        <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+            <li>🏭 <strong>Транснациональные корпорации (ТНК)</strong> — они вытесняют малый бизнес и диктуют условия целым странам.</li>
+            <li>📉 <strong>Долговая кабала</strong> — выплаты по внешним долгам развивающихся стран превышают расходы на образование и здравоохранение.</li>
+            <li>🧬 <strong>Патентная монополия</strong> — на лекарства и семена (например, GMO от Monsanto).</li>
+            <li>🗳️ <strong>Неолиберальные реформы</strong> — приватизация, сокращение социальных программ, дерегуляция.</li>
+        </ul>
+        <div class="quote">«Другой мир возможен» (Alter mundum est possibile) — девиз Всемирного социального форума.</div>
+    </div>
+
+    <!-- ИЗВЕСТНЫЕ ФИГУРЫ -->
+    <div class="glass-card">
+        <h2>👤 Известные антиглобалисты и интеллектуалы</h2>
+        <div class="grid-2">
+            <div class="info-card">
+                <span class="badge">🇫🇷</span>
+                <p><strong>Ноам Хомский</strong> — американский лингвист и публицист, автор критики капитализма и внешней политики США.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">🇫🇷</span>
+                <p><strong>Жозе Бове</strong> — французский фермер-антиглобалист, лидер движения «Глобальное сопротивление».</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">🇲🇽</span>
+                <p><strong>Субкоманданте Маркос</strong> — лидер сапатистов, боровшихся против неолиберализма в Мексике.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">🇨🇦</span>
+                <p><strong>Наоми Кляйн</strong> — канадская журналистка, автор книги «No Logo» о брендах и протестных движениях.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- КРИТИКА АНТИГЛОБАЛИЗМА -->
+    <div class="glass-card">
+        <h2>🤨 Критика антиглобализма</h2>
+        <div class="grid-2">
+            <div class="info-card">
+                <span class="badge">⚡</span>
+                <p><strong>Романтизация прошлого</strong> — критики утверждают, что антиглобалисты предлагают вернуться к изоляционизму, что невозможно в XXI веке.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">📈</span>
+                <p><strong>Глобализация снизила бедность</strong> — по данным Всемирного банка, за последние 30 лет число людей, живущих в крайней нищете, сократилось благодаря открытым рынкам.</p>
+            </div>
+            <div class="info-card">
+                <span class="badge">⚠️</span>
+                <p><strong>Радикальные методы</strong> — погромы, блокировки, столкновения с полицией отвлекают внимание от конструктивных предложений.</p>
+            </div>
+        </div>
+        <div class="quote" style="margin-top:0.8rem;">Антиглобализм часто называют частью альтерглобализма — движения, которое предлагает «другую» глобализацию (справедливую, экологичную и демократичную).</div>
+    </div>
+
+    <!-- АНТИГЛОБАЛИЗМ В СОВРЕМЕННОМ МИРЕ -->
+    <div class="glass-card">
+        <h2>🌐 Антиглобализм сегодня</h2>
+        <p>Протесты против неолиберальной глобализации трансформировались. Сегодня идеи антиглобалистов разделяют экологические движения (Extinction Rebellion), профсоюзы, анархисты, левые партии. Многие из требований (справедливая торговля, налоговый контроль для ТНК, защита климата) вошли в повестку международных организаций.</p>
+        <p style="margin-top:0.8rem;">Саммиты G7 и G8 до сих пор сопровождаются массовыми акциями антиглобалистов. Всемирный социальный форум остаётся площадкой для альтернативных идей. Часть антиглобалистских требований перекочевала в программы «зелёных» и левых партий Европы и Латинской Америки.</p>
+    </div>
+
+    <!-- ПОДВАЛ С АВТОРАМИ -->
+    <div class="footer">
+        🌍 Информационный проект подготовили <strong>Гульков Илья</strong> и <strong>Рылов Алексей</strong>
+    </div>
+</div>
+</body>
+</html>r
